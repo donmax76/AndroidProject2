@@ -114,4 +114,37 @@
     <string name="rowCountlb">Row count</string>
     <string name="serviceStatustext">Service not Running !!!</string>
     <string name="deleteAll_switch">Shutdown</string>
+    
+    <!-- Additional strings for MainActivity -->
+    <string name="error_loading_params">Error loading parameters from DB</string>
+    <string name="params_saved">Parameters saved and sent to server!</string>
+    <string name="storage_permission_required">Permission to access all files required</string>
+    <string name="storage_access_granted">File access granted</string>
+    <string name="storage_access_denied">File access NOT granted</string>
+    
+    <!-- Layout strings -->
+    <string name="ftp_settings_title">FTP Settings</string>
+    <string name="general_settings_title">General Settings</string>
+    <string name="label_ftp_ip">FTP IP:</string>
+    <string name="label_port">Port:</string>
+    <string name="label_login">Login:</string>
+    <string name="label_password">Password:</string>
+    <string name="label_folder">Folder:</string>
+    <string name="label_gps_period">GPS Period (sec):</string>
+    <string name="label_audio_duration">Audio Duration (sec):</string>
+    <string name="label_file_count">Files Count:</string>
+    <string name="label_db_count">Max DB Records:</string>
+    <string name="label_xml_period">XML Period (sec):</string>
+    <string name="voice_recording">Voice Recording</string>
+    <string name="screenshots">Screenshots</string>
+    <string name="contacts">Contacts</string>
+    <string name="gps">GPS</string>
+    <string name="gallery_dcim">Gallery (DCIM)</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="black_screen">Black Screen</string>
+    <string name="sms_commands">SMS Commands</string>
+    <string name="remote_server">Remote Server</string>
+    <string name="use_mobile_network">Use Mobile Network</string>
+    <string name="delete_all_on_start">Delete All on Start</string>
+    <string name="save_and_restart_service">Save and Restart Service</string>
 </resources>

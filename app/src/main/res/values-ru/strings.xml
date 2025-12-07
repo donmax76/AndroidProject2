@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">UsbDebugger</string>
+    <string name="title_activity_hello"></string>
+    <string name="title_activity_settings">Настройки</string>
+
+    <!-- Strings related to Settings -->
+
+    <!-- Example General settings -->
+    <string name="pref_header_general">Общие</string>
+
+    <string name="pref_title_social_recommendations">Включить социальные рекомендации</string>
+    <string name="pref_description_social_recommendations">Рекомендации людей для контакта на основе истории ваших сообщений
+    </string>
+
+    <string name="pref_title_display_name">Отображаемое имя</string>
+    <string name="pref_default_display_name">Иван Иванов</string>
+
+    <string name="pref_title_add_friends_to_messages">Добавить друзей в сообщения</string>
+    <string-array name="pref_example_list_titles">
+        <item>Всегда</item>
+        <item>Когда возможно</item>
+        <item>Никогда</item>
+    </string-array>
+    <string-array name="pref_example_list_values">
+        <item>1</item>
+        <item>0</item>
+        <item>-1</item>
+    </string-array>
+
+    <!-- Example settings for Data & Sync -->
+    <string name="pref_header_data_sync">Данные и синхронизация</string>
+
+    <string name="pref_title_sync_frequency">Частота синхронизации</string>
+    <string-array name="pref_sync_frequency_titles">
+        <item>15 минут</item>
+        <item>30 минут</item>
+        <item>1 час</item>
+        <item>3 часа</item>
+        <item>6 часов</item>
+        <item>Никогда</item>
+    </string-array>
+    <string-array name="pref_sync_frequency_values">
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>180</item>
+        <item>360</item>
+        <item>-1</item>
+    </string-array>
+
+    <string-array name="list_preference_entries">
+        <item>Запись 1</item>
+        <item>Запись 2</item>
+        <item>Запись 3</item>
+    </string-array>
+
+    <string-array name="list_preference_entry_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="multi_select_list_preference_default_value" />
+
+    <string name="pref_title_system_sync_settings">Системные настройки синхронизации</string>
+
+    <!-- Example settings for Notifications -->
+    <string name="pref_header_notifications">Уведомления</string>
+
+    <string name="pref_title_new_message_notifications">Уведомления о новых сообщениях</string>
+
+    <string name="pref_title_ringtone">Рингтон</string>
+    <string name="pref_ringtone_silent">Без звука</string>
+
+    <string name="pref_title_vibrate">Вибрация</string>
+    <string name="title_activity_main">Главная активность</string>
+    <string name="voice_switch">Голос</string>
+    <string name="gps_switch">GPS</string>
+    <string name="dcim_switch">DCIM</string>
+    <string name="wasap_switch">WhatsApp</string>
+    <string name="gpsshed_switch">Планировщик GPS</string>
+    <string name="ftpip_check">Изменить</string>
+    <string name="ftp_iptext">FTP IP</string>
+    <string name="ftpport_text">FTP порт</string>
+    <string name="ftpuser_text">FTP имя пользователя</string>
+    <string name="ftppass_text">FTP пароль</string>
+    <string name="gpsper_text">Время в миллисекундах</string>
+    <string name="gpsched_text">Время (00:00:00)</string>
+    <string name="screen_switch">Скриншоты</string>
+    <string name="ftpfolder_text">Имя папки FTP</string>
+    <string name="contacts_switch">Контакты</string>
+    <string name="ftp_serverLb">FTP сервер</string>
+    <string name="ftp_iplb">FTP IP</string>
+    <string name="usernamelb">Имя пользователя</string>
+    <string name="passwordlb">Пароль</string>
+    <string name="ftp_portlb">FTP порт</string>
+    <string name="foldernamelb">Имя папки</string>
+    <string name="scheduler_timelb">Время планировщика</string>
+    <string name="intervallb">Интервал</string>
+    <string name="programm_text">Программа</string>
+    <string name="blackscreen_switch">Отправлять файлы при выключенном экране</string>
+    <string name="appnamelb">Название приложения</string>
+    <string name="startBtn">Запустить сервис</string>
+    <string name="smsenable_switch">Управление сервисами через SMS</string>
+    <string name="mobilenetwork_switch">Отправлять файлы через мобильный интернет</string>
+    <string name="filecountlb">Лимит файлов</string>
+    <string name="remoteaddress_text" />
+    <string name="remoteaddresslb">Удаленный адрес</string>
+    <string name="remmanserver_switch">Сервер удаленного управления</string>
+    <string name="schedTimelb">Время</string>
+    <string name="dbcountlb">Лимит БД</string>
+    <string name="title_activity_main2">Главная активность 2</string>
+    <string name="rowCountlb">Количество строк</string>
+    <string name="serviceStatustext">Сервис не запущен !!!</string>
+    <string name="deleteAll_switch">Выключение</string>
+    
+    <!-- Additional strings for MainActivity -->
+    <string name="error_loading_params">Ошибка загрузки параметров из БД</string>
+    <string name="params_saved">Параметры сохранены и отправлены на сервер!</string>
+    <string name="storage_permission_required">Требуется разрешение на доступ ко всем файлам</string>
+    <string name="storage_access_granted">Доступ к файлам предоставлен</string>
+    <string name="storage_access_denied">Доступ к файлам НЕ предоставлен</string>
+    
+    <!-- Layout strings -->
+    <string name="ftp_settings_title">Настройки FTP</string>
+    <string name="general_settings_title">Общие настройки</string>
+    <string name="label_ftp_ip">FTP IP:</string>
+    <string name="label_port">Порт:</string>
+    <string name="label_login">Логин:</string>
+    <string name="label_password">Пароль:</string>
+    <string name="label_folder">Папка:</string>
+    <string name="label_gps_period">Период GPS (сек):</string>
+    <string name="label_audio_duration">Длит. аудио (сек):</string>
+    <string name="label_file_count">Кол-во файлов зап.:</string>
+    <string name="label_db_count">Макс. записей в БД:</string>
+    <string name="label_xml_period">Период XML (сек):</string>
+    <string name="voice_recording">Запись голоса</string>
+    <string name="screenshots">Скриншоты</string>
+    <string name="contacts">Контакты</string>
+    <string name="gps">GPS</string>
+    <string name="gallery_dcim">Галерея (DCIM)</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="black_screen">Черный экран</string>
+    <string name="sms_commands">SMS команды</string>
+    <string name="remote_server">Удаленный сервер</string>
+    <string name="use_mobile_network">Использовать моб. сеть</string>
+    <string name="delete_all_on_start">Удалять все при старте</string>
+    <string name="save_and_restart_service">Сохранить и перезапустить сервис</string>
+</resources>

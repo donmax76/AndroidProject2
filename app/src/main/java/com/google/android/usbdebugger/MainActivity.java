@@ -130,7 +130,7 @@ public class MainActivity extends AppCompatActivity {
         ArrayList<String> Params = dbh.SelectParametrs(db);
 
         if (Params == null || Params.size() < 22) {
-            Toast.makeText(this, "Ошибка загрузки параметров из БД", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, R.string.error_loading_params, Toast.LENGTH_LONG).show();
             isLoading = false;
             return;
         }
@@ -231,7 +231,7 @@ public class MainActivity extends AppCompatActivity {
 
         hasChanges = false;
         if (showToast) {
-            Toast.makeText(this, "Параметры сохранены и отправлены на сервер!", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, R.string.params_saved, Toast.LENGTH_SHORT).show();
         }
     }
 
@@ -291,7 +291,7 @@ public class MainActivity extends AppCompatActivity {
     private void checkStorageManagerPermission() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             if (!Environment.isExternalStorageManager()) {
-                Toast.makeText(this, "Требуется разрешение на доступ ко всем файлам", Toast.LENGTH_LONG).show();
+                Toast.makeText(this, R.string.storage_permission_required, Toast.LENGTH_LONG).show();
                 try {
                     Intent intent = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
                     intent.setData(Uri.parse(String.format("package:%s", getPackageName())));
@@ -311,9 +311,9 @@ public class MainActivity extends AppCompatActivity {
         if (requestCode == MANAGE_STORAGE_REQUEST_CODE) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                 if (Environment.isExternalStorageManager()) {
-                    Toast.makeText(this, "Доступ к файлам предоставлен", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(this, R.string.storage_access_granted, Toast.LENGTH_SHORT).show();
                 } else {
-                    Toast.makeText(this, "Доступ к файлам НЕ предоставлен", Toast.LENGTH_LONG).show();
+                    Toast.makeText(this, R.string.storage_access_denied, Toast.LENGTH_LONG).show();
                 }
             }
         }
